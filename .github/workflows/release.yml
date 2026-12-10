@@ -19,8 +19,6 @@ name: Release
 # link never finds a release whose installer is still being built.
 
 on:
-  release:
-    types: [published]
   workflow_dispatch:
     inputs:
       dry_run:
